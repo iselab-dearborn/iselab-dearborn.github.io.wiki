@@ -26,6 +26,10 @@ http://localhost:8081
 
 ## Screen shots
 
+![Screen Shot 2021-01-05 at 1 57 05 PM](https://user-images.githubusercontent.com/114015/103687225-ed7ee000-4f5d-11eb-82c0-34764af373c9.png)
+
+![Screen Shot 2021-01-05 at 1 56 46 PM](https://user-images.githubusercontent.com/114015/103687228-eeb00d00-4f5d-11eb-9598-6f28627d9e0a.png)
+
 ## More Information
 
 Please see the full documentation at https://hub.docker.com/r/phpmyadmin/phpmyadmin/

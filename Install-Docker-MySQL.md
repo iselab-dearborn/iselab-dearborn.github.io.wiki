@@ -34,7 +34,7 @@ MySQL provides several clients to access the databases and perform commands/scri
 
 - [Click here](https://github.com/iselab-dearborn/iselab-dearborn.github.io/wiki/Install-Docker-phpMyAdmin) to install a container for phpMyAdmin
 
-## Screen shots
+## Screenshots
 
 If everything is running properly, you will be able to see the following screen shots:
 

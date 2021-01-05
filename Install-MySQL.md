@@ -14,7 +14,7 @@ docker run -d -p 3306:3306 --name mysql -e MYSQL_ROOT_PASSWORD=root mysql:5.7
 
 Note that most important option is the `MYSQL_ROOT_PASSWORD`, We also use the `-d` option to run the container as a background process
 
-When the process is over, you can access this database with the following properties:
+When the process is over, you can use the following information to access this database:
 
 | Properties  |          Value           |
 | ----------- | :----------------------: |

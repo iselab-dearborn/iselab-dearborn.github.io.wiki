@@ -31,4 +31,4 @@ MySQL provides several clients to access the databases and perform commands/scri
 
 ## More Information
 
-Please see the full documentation at https://hub.docker.com/r/phpmyadmin/phpmyadmin/
+Please see the full documentation at https://hub.docker.com/_/mysql

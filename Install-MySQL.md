@@ -22,3 +22,6 @@ When the process is over, you can use the following information to access this d
 | PORT        |           3306           |
 | DB_USER     |           root           |
 | DB_PASSWORD |           root           |
+
+MySQl provides several clients to access the databases and perform commands/scripts such as MySQL Workbench and phpMyAdmin. Regarding phpMyAdmin, it is possible to access it by using your browser. If you want to create a container for such tool, please click here
+

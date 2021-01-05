@@ -5,8 +5,6 @@
 
 ## Steps 
 
-
-
 1. Download Docker MySQL Image
 
 ```console
@@ -35,6 +33,14 @@ When the process is over, you can use the following information to access this d
 MySQL provides several clients to access the databases and perform commands/scripts such as [MySQL Workbench](https://dev.mysql.com/downloads/workbench/) and [phpMyAdmin](http://phpmyadmin.net). 
 
 - [Click here](https://github.com/iselab-dearborn/iselab-dearborn.github.io/wiki/Install-Docker-phpMyAdmin) to install a container for phpMyAdmin
+
+## Screen shots
+
+If everything is running properly, you will be able to see the following screen shots:
+
+![Screen Shot 2021-01-05 at 1 49 55 PM](https://user-images.githubusercontent.com/114015/103686527-f4f1b980-4f5c-11eb-8ad6-acd19d3c2bfd.png)
+
+![Screen Shot 2021-01-05 at 1 49 13 PM](https://user-images.githubusercontent.com/114015/103686600-105cc480-4f5d-11eb-9fdd-4af665feeb28.png)
 
 ## More Information
 

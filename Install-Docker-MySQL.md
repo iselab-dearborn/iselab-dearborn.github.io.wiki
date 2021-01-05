@@ -38,7 +38,11 @@ MySQL provides several clients to access the databases and perform commands/scri
 
 If everything is running properly, you will be able to see the following screen shots:
 
+**Image**
+
 ![Screen Shot 2021-01-05 at 1 49 55 PM](https://user-images.githubusercontent.com/114015/103686527-f4f1b980-4f5c-11eb-8ad6-acd19d3c2bfd.png)
+
+**Container**
 
 ![Screen Shot 2021-01-05 at 1 49 13 PM](https://user-images.githubusercontent.com/114015/103686600-105cc480-4f5d-11eb-9fdd-4af665feeb28.png)
 

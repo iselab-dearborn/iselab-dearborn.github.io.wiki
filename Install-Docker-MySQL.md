@@ -1,10 +1,11 @@
 ## Prerequisites
 
-First, you need to install [Docker](https://www.docker.com) in your localhost. The installation depends on which operating system you use. Then, [click here](https://docs.docker.com/get-docker/) to see how to install it on your machine.
+ - You need to install [Docker](https://www.docker.com) in your localhost. The installation depends on which operating system you use. Then, [click here](https://docs.docker.com/get-docker/) to see how to install it on your machine.
+ - All steps require the use of Console/Terminal.
 
 ## Steps 
 
-All steps require the use of Console/Terminal.
+
 
 1. Download Docker MySQL Image
 

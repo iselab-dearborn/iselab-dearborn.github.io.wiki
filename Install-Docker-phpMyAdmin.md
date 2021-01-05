@@ -1,4 +1,8 @@
-## Install phpMyAdmin
+## Prerequisites
+
+ - You need to install [Docker](https://www.docker.com) in your localhost. The installation depends on which operating system you use. Then, [click here](https://docs.docker.com/get-docker/) to see how to install it on your machine.
+ - All steps require the use of Console/Terminal.
+ - Install MySQL. [Click here](https://github.com/iselab-dearborn/iselab-dearborn.github.io/wiki/Install-Docker-MySQL) to see how to install it on Docker Container
 
 1. Download Docker phpMyAdmin Image
 

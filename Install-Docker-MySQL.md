@@ -40,11 +40,11 @@ If everything is running properly, you will be able to see the following screen 
 
 **Image**
 
-![Screen Shot 2021-01-05 at 1 49 55 PM](https://user-images.githubusercontent.com/114015/103686527-f4f1b980-4f5c-11eb-8ad6-acd19d3c2bfd.png)
+![Screen Shot 2021-01-05 at 1 59 47 PM](https://user-images.githubusercontent.com/114015/103687464-51090d80-4f5e-11eb-9483-6cc6dc2f3497.png)
+
+![Screen Shot 2021-01-05 at 1 59 52 PM](https://user-images.githubusercontent.com/114015/103687465-51a1a400-4f5e-11eb-80be-bfb451d4c669.png)
 
 **Container**
-
-![Screen Shot 2021-01-05 at 1 49 13 PM](https://user-images.githubusercontent.com/114015/103686600-105cc480-4f5d-11eb-9fdd-4af665feeb28.png)
 
 ## More Information
 

@@ -1,3 +1,7 @@
+## Prerequisite
+
+## Steps 
+
 1. Download Docker MySQL Image
 
 ```console

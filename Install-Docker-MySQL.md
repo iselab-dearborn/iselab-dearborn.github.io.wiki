@@ -42,9 +42,9 @@ If everything is running properly, you will be able to see the following screen 
 
 ![Screen Shot 2021-01-05 at 1 59 47 PM](https://user-images.githubusercontent.com/114015/103687464-51090d80-4f5e-11eb-9483-6cc6dc2f3497.png)
 
-![Screen Shot 2021-01-05 at 1 59 52 PM](https://user-images.githubusercontent.com/114015/103687465-51a1a400-4f5e-11eb-80be-bfb451d4c669.png)
-
 **Container**
+
+![Screen Shot 2021-01-05 at 1 59 52 PM](https://user-images.githubusercontent.com/114015/103687465-51a1a400-4f5e-11eb-80be-bfb451d4c669.png)
 
 ## More Information
 

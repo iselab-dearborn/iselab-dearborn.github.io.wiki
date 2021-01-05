@@ -24,7 +24,7 @@ When the process is over, you can access this tool at your browser by accessing:
 http://localhost:8081
 ```
 
-## Screen shots
+## Screenshots
 
 ![Screen Shot 2021-01-05 at 1 57 05 PM](https://user-images.githubusercontent.com/114015/103687225-ed7ee000-4f5d-11eb-82c0-34764af373c9.png)
 

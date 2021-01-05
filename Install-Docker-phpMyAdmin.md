@@ -4,6 +4,8 @@
  - All steps require the use of Console/Terminal.
  - Install MySQL. [Click here](https://github.com/iselab-dearborn/iselab-dearborn.github.io/wiki/Install-Docker-MySQL) to see how to install it on Docker Container
 
+## Steps
+
 1. Download Docker phpMyAdmin Image
 
 ```console

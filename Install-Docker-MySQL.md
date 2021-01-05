@@ -1,5 +1,3 @@
-## Docker Container
-
 1. Download Docker MySQL Image
 
 ```console

@@ -2,6 +2,8 @@
 
 ## Steps 
 
+All steps require the use of Console/Terminal.
+
 1. Download Docker MySQL Image
 
 ```console

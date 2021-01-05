@@ -8,7 +8,7 @@
 
 1. Download Docker phpMyAdmin Image
 
-```console
+```properties
 docker pull phpmyadmin/phpmyadmin:5.0.0
 ```
 

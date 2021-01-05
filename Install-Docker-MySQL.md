@@ -29,3 +29,6 @@ When the process is over, you can use the following information to access this d
 
 MySQL provides several clients to access the databases and perform commands/scripts such as [MySQL Workbench](https://dev.mysql.com/downloads/workbench/) and [phpMyAdmin](http://phpmyadmin.net). Regarding phpMyAdmin, it is possible to access it by using your browser. If you want to create a container for such tool, please [click here](https://github.com/iselab-dearborn/iselab-dearborn.github.io/wiki/Install-Docker-phpMyAdmin)
 
+## More Information
+
+Please see the full documentation at https://hub.docker.com/r/phpmyadmin/phpmyadmin/

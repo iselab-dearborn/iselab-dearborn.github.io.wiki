@@ -23,3 +23,9 @@ When the process is over, you can access this tool at your browser by accessing:
 ```console
 http://localhost:8081
 ```
+
+## Screen shots
+
+## More Information
+
+Please see the full documentation at https://hub.docker.com/r/phpmyadmin/phpmyadmin/

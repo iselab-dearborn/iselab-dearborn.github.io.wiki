@@ -30,7 +30,11 @@ When the process is over, you can use the following information to access this d
 | DB_USER     |           root           |
 | DB_PASSWORD |           root           |
 
-MySQL provides several clients to access the databases and perform commands/scripts such as [MySQL Workbench](https://dev.mysql.com/downloads/workbench/) and [phpMyAdmin](http://phpmyadmin.net). Regarding phpMyAdmin, it is possible to access it by using your browser. If you want to create a container for such tool, please [click here](https://github.com/iselab-dearborn/iselab-dearborn.github.io/wiki/Install-Docker-phpMyAdmin)
+## MySQL Clients
+
+MySQL provides several clients to access the databases and perform commands/scripts such as [MySQL Workbench](https://dev.mysql.com/downloads/workbench/) and [phpMyAdmin](http://phpmyadmin.net). 
+
+- [Click here](https://github.com/iselab-dearborn/iselab-dearborn.github.io/wiki/Install-Docker-phpMyAdmin) to install a container for phpMyAdmin
 
 ## More Information
 

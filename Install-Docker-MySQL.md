@@ -36,7 +36,7 @@ MySQL provides several clients to access the databases and perform commands/scri
 
 ## Screenshots
 
-If everything is running properly, you will be able to see the following screen shots:
+If everything is running properly, you will be able to see the following screenshots:
 
 **Image**
 

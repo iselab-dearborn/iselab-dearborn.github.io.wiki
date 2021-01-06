@@ -32,7 +32,7 @@ When the process is over, you can use the following information to access this d
 
 MySQL provides several clients to access the databases and perform commands/scripts such as [MySQL Workbench](https://dev.mysql.com/downloads/workbench/) and [phpMyAdmin](http://phpmyadmin.net). 
 
-- [Click here](https://github.com/iselab-dearborn/iselab-dearborn.github.io/wiki/Install-Docker-phpMyAdmin) to install a container for phpMyAdmin
+- [Click here](https://github.com/iselab-dearborn/iselab-dearborn.github.io/wiki/Install-Docker-phpMyAdmin) to install a Docker container for phpMyAdmin
 
 ## Screenshots
 

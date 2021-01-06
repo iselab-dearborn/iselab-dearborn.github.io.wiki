@@ -20,9 +20,7 @@ $ docker run -d --link mysql:db --name phpmyadmin -p 8081:80 phpmyadmin/phpmyadm
 
 When the process is over, you can access this tool at your browser by accessing:
 
-```console
-http://localhost:8081
-```
+* http://localhost:8081
 
 ## Screenshots
 
